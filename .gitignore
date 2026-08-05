@@ -1,0 +1,19 @@
+# This repository is source code only. Keep all real applicant data local.
+data/
+applications/
+private/
+.env
+
+# Generated documents and LaTeX build artifacts.
+*.pdf
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Local environments, caches and operating-system files.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

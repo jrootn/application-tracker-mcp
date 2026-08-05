@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "application-tracker-mcp"
+version = "0.1.0"
+description = "A privacy-first MCP server for application tracking, LaTeX document drafts, interview preparation, and public job-board discovery."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Application Tracker MCP contributors" }]
+keywords = ["mcp", "job-search", "application-tracker", "latex", "career"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = ["mcp>=2,<3"]
+
+[project.scripts]
+application-tracker-mcp = "application_tracker_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/application_tracker_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

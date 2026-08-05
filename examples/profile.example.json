@@ -1,0 +1,32 @@
+{
+  "name": "Alex Morgan",
+  "contact": {
+    "email": "alex.morgan@example.invalid",
+    "location": "Example City, Exampleland"
+  },
+  "summary": "Applied machine-learning engineer with verified experience in data products and reliable deployment.",
+  "skills": [
+    "Python",
+    "PyTorch",
+    "computer vision",
+    "Docker",
+    "FastAPI",
+    "MLOps"
+  ],
+  "evidence": [
+    "Built a monitored model-serving API for computer-vision workflows.",
+    "Evaluated model failures across changing image-capture conditions.",
+    "Delivered reproducible data-preparation and evaluation pipelines."
+  ],
+  "experience": [
+    {
+      "role": "Applied ML Engineer",
+      "company": "Example Systems",
+      "dates": "2024–present",
+      "bullets": [
+        "Replace this fictional example with a verified accomplishment.",
+        "Keep all metrics and claims evidence-based."
+      ]
+    }
+  ]
+}
